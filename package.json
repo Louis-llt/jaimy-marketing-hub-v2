@@ -1,0 +1,16 @@
+{
+  "name": "jaimy-ruflo-service",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Ruflo MCP server for Jaimy Marketing Hub — HTTP transport",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ruflo": "^3.5.42",
+    "express": "^4.21.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
